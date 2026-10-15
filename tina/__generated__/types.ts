@@ -358,8 +358,10 @@ export type Roles = Node & Document & {
   slug: Scalars['String']['output'];
   emoji?: Maybe<Scalars['String']['output']>;
   commitment: Scalars['String']['output'];
+  about?: Maybe<Scalars['String']['output']>;
   responsibilities: Scalars['String']['output'];
   requirements: Scalars['String']['output'];
+  offer?: Maybe<Scalars['String']['output']>;
   id: Scalars['ID']['output'];
   _sys: SystemInfo;
   _values: Scalars['JSON']['output'];
@@ -370,8 +372,10 @@ export type RolesFilter = {
   slug?: InputMaybe<StringFilter>;
   emoji?: InputMaybe<StringFilter>;
   commitment?: InputMaybe<StringFilter>;
+  about?: InputMaybe<StringFilter>;
   responsibilities?: InputMaybe<StringFilter>;
   requirements?: InputMaybe<StringFilter>;
+  offer?: InputMaybe<StringFilter>;
 };
 
 export type RolesConnectionEdges = {
@@ -731,8 +735,10 @@ export type RolesMutation = {
   slug?: InputMaybe<Scalars['String']['input']>;
   emoji?: InputMaybe<Scalars['String']['input']>;
   commitment?: InputMaybe<Scalars['String']['input']>;
+  about?: InputMaybe<Scalars['String']['input']>;
   responsibilities?: InputMaybe<Scalars['String']['input']>;
   requirements?: InputMaybe<Scalars['String']['input']>;
+  offer?: InputMaybe<Scalars['String']['input']>;
 };
 
 export type RoadmapMutation = {
@@ -830,8 +836,10 @@ export type RolesFilter = {
   slug?: StringFilter | null | undefined;
   emoji?: StringFilter | null | undefined;
   commitment?: StringFilter | null | undefined;
+  about?: StringFilter | null | undefined;
   responsibilities?: StringFilter | null | undefined;
   requirements?: StringFilter | null | undefined;
+  offer?: StringFilter | null | undefined;
 };
 
 export type RoadmapFilter = {
@@ -876,7 +884,7 @@ export type TeamFilter = {
 
 export type PostsPartsFragment = { __typename: 'Posts', title: string, slug: string, description: string | null, date: string | null, author: string | null, image: string | null, cardImage: string | null, isIntro: boolean | null, order: number | null, body: string | null };
 
-export type RolesPartsFragment = { __typename: 'Roles', title: string, slug: string, emoji: string | null, commitment: string, responsibilities: string, requirements: string };
+export type RolesPartsFragment = { __typename: 'Roles', title: string, slug: string, emoji: string | null, commitment: string, about: string | null, responsibilities: string, requirements: string, offer: string | null };
 
 export type RoadmapPartsFragment = { __typename: 'Roadmap', title: string, slug: string, description: string | null, body: string | null };
 
@@ -912,7 +920,7 @@ export type RolesQueryVariables = Exact<{
 }>;
 
 
-export type RolesQuery = { roles: { __typename: 'Roles', id: string, title: string, slug: string, emoji: string | null, commitment: string, responsibilities: string, requirements: string, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string } } };
+export type RolesQuery = { roles: { __typename: 'Roles', id: string, title: string, slug: string, emoji: string | null, commitment: string, about: string | null, responsibilities: string, requirements: string, offer: string | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string } } };
 
 export type RolesConnectionQueryVariables = Exact<{
   before?: string | null | undefined;
@@ -924,7 +932,7 @@ export type RolesConnectionQueryVariables = Exact<{
 }>;
 
 
-export type RolesConnectionQuery = { rolesConnection: { totalCount: number, pageInfo: { hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges: Array<{ cursor: string, node: { __typename: 'Roles', id: string, title: string, slug: string, emoji: string | null, commitment: string, responsibilities: string, requirements: string, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string } } | null } | null> | null } };
+export type RolesConnectionQuery = { rolesConnection: { totalCount: number, pageInfo: { hasPreviousPage: boolean, hasNextPage: boolean, startCursor: string, endCursor: string }, edges: Array<{ cursor: string, node: { __typename: 'Roles', id: string, title: string, slug: string, emoji: string | null, commitment: string, about: string | null, responsibilities: string, requirements: string, offer: string | null, _sys: { filename: string, basename: string, hasReferences: boolean | null, breadcrumbs: Array<string>, path: string, relativePath: string, extension: string } } | null } | null> | null } };
 
 export type RoadmapQueryVariables = Exact<{
   relativePath: string;
@@ -1043,8 +1051,10 @@ export const RolesPartsFragmentDoc = gql`
   slug
   emoji
   commitment
+  about
   responsibilities
   requirements
+  offer
 }
     `;
 export const RoadmapPartsFragmentDoc = gql`

@@ -118,6 +118,15 @@ export default defineConfig({
             required: true,
           },
           {
+            name: "about",
+            label: "About This Role",
+            type: "string",
+            required: false,
+            ui: {
+              component: "textarea",
+            },
+          },
+          {
             name: "responsibilities",
             label: "Responsibilities",
             type: "string",
@@ -131,6 +140,15 @@ export default defineConfig({
             label: "Requirements",
             type: "string",
             required: true,
+            ui: {
+              component: "textarea",
+            },
+          },
+          {
+            name: "offer",
+            label: "What We Offer",
+            type: "string",
+            required: false,
             ui: {
               component: "textarea",
             },

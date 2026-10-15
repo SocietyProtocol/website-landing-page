@@ -57,6 +57,17 @@ export default function Roles() {
                     {role.title}
                   </h3>
 
+                  {role.about?.trim() && (
+                    <div className="mb-6">
+                      <h4 className="font-mono text-[14px] tracking-widest text-[var(--color-accent-cyan)] mb-3">
+                        ABOUT THIS ROLE
+                      </h4>
+                      <div className="font-body text-[18px] text-[var(--color-text-slate)] leading-[160%] whitespace-pre-line">
+                        {role.about}
+                      </div>
+                    </div>
+                  )}
+
                   <div className="mb-6">
                     <h4 className="font-mono text-[14px] tracking-widest text-[var(--color-accent-cyan)] mb-3">
                       RESPONSIBILITIES
@@ -66,7 +77,7 @@ export default function Roles() {
                     </div>
                   </div>
 
-                  <div>
+                  <div className="mb-6">
                     <h4 className="font-mono text-[14px] tracking-widest text-[var(--color-accent-cyan)] mb-3">
                       REQUIREMENTS
                     </h4>
@@ -74,6 +85,17 @@ export default function Roles() {
                       {role.requirements}
                     </div>
                   </div>
+
+                  {role.offer?.trim() && (
+                    <div className="mb-6">
+                      <h4 className="font-mono text-[14px] tracking-widest text-[var(--color-accent-cyan)] mb-3">
+                        WHAT WE OFFER
+                      </h4>
+                      <div className="font-body text-[18px] text-[var(--color-text-slate)] leading-[160%] whitespace-pre-line">
+                        {role.offer}
+                      </div>
+                    </div>
+                  )}
 
                 </div>
               ))}

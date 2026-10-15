@@ -27,8 +27,10 @@ export const RolesPartsFragmentDoc = gql`
   slug
   emoji
   commitment
+  about
   responsibilities
   requirements
+  offer
 }
     `;
 export const RoadmapPartsFragmentDoc = gql`

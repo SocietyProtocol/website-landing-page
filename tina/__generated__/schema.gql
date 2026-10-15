@@ -187,8 +187,10 @@ type Roles implements Node & Document {
   slug: String!
   emoji: String
   commitment: String!
+  about: String
   responsibilities: String!
   requirements: String!
+  offer: String
   id: ID!
   _sys: SystemInfo!
   _values: JSON!
@@ -199,8 +201,10 @@ input RolesFilter {
   slug: StringFilter
   emoji: StringFilter
   commitment: StringFilter
+  about: StringFilter
   responsibilities: StringFilter
   requirements: StringFilter
+  offer: StringFilter
 }
 
 type RolesConnectionEdges {
@@ -425,8 +429,10 @@ input RolesMutation {
   slug: String
   emoji: String
   commitment: String
+  about: String
   responsibilities: String
   requirements: String
+  offer: String
 }
 
 input RoadmapMutation {

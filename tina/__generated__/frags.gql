@@ -18,8 +18,10 @@ fragment RolesParts on Roles {
   slug
   emoji
   commitment
+  about
   responsibilities
   requirements
+  offer
 }
 
 fragment RoadmapParts on Roadmap {
