@@ -33,8 +33,10 @@ export interface RoleFrontmatter {
   slug: string;
   emoji?: string;
   commitment: string;
+  about?: string;
   responsibilities: string;
   requirements: string;
+  offer?: string;
 }
 
 function readMdxFiles(directory: string): string[] {
